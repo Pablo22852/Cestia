@@ -13,6 +13,7 @@ The user of each event is the `id` of the customer (example: `"u0042"`). The fun
 
 ## Events
 
+
 | Event | When | Properties |
 |---|---|---|
 | `app_opened` | the customer opens the app | — |
